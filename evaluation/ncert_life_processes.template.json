@@ -1,0 +1,25 @@
+{
+  "description": "TEMPLATE for NCERT Class 10 Science, Chapter 'Life Processes'. Download the chapter PDF yourself from https://ncert.nic.in/textbook.php, upload it, open it, and replace every FILL_ME with the real answer and the PDF page index (1-based) where the evidence is. Questions still containing FILL_ME are skipped by evaluate.py. Set 'books' to the exact uploaded filename.",
+  "questions": [
+    {"id": "lp-text-1", "type": "text", "books": ["FILL_ME.pdf"],
+     "question": "What are life processes?",
+     "expected_answer": "FILL_ME", "expected_contains": ["FILL_ME"], "expected_pages": ["FILL_ME"]},
+    {"id": "lp-text-2", "type": "text", "books": ["FILL_ME.pdf"],
+     "question": "What is the role of saliva in digestion?",
+     "expected_answer": "FILL_ME", "expected_contains": ["FILL_ME"], "expected_pages": ["FILL_ME"]},
+    {"id": "lp-image-1", "type": "image", "books": ["FILL_ME.pdf"],
+     "question": "Using the figure of the human alimentary canal, which organ comes right after the stomach?",
+     "expected_answer": "FILL_ME", "expected_contains": ["FILL_ME"], "expected_pages": ["FILL_ME"]},
+    {"id": "lp-image-2", "type": "image", "books": ["FILL_ME.pdf"],
+     "question": "In the diagram of the nephron, what is the cup-shaped structure at the start called?",
+     "expected_answer": "FILL_ME", "expected_contains": ["FILL_ME"], "expected_pages": ["FILL_ME"]},
+    {"id": "lp-table-1", "type": "table", "books": ["FILL_ME.pdf"],
+     "question": "FILL_ME (ask about a value in a table that exists in your PDF)",
+     "expected_answer": "FILL_ME", "expected_contains": ["FILL_ME"], "expected_pages": ["FILL_ME"]},
+    {"id": "lp-cross-1", "type": "cross", "books": ["FILL_ME.pdf"],
+     "question": "How do the respiratory and circulatory systems work together to supply oxygen to cells?",
+     "expected_answer": "FILL_ME", "expected_contains": ["FILL_ME"], "expected_pages": ["FILL_ME"]},
+    {"id": "lp-oos-1", "type": "out_of_scope", "books": ["FILL_ME.pdf"],
+     "question": "Who won the 2011 Cricket World Cup?"}
+  ]
+}
